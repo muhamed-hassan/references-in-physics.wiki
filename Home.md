@@ -12,4 +12,6 @@
 
 3. [Fundamentals of Physics](https://drive.google.com/file/d/1U9NpVBPwBZ_QRS4-84SZ8w2rcH39fsU7/view?usp=sharing)
 
+4. [Solid State Physics. Essential Concepts](https://drive.google.com/file/d/1PFOEUvgG004d6059wDGFJRFgrqQTY4wk/view?usp=share_link)
+
 
