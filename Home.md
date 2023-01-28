@@ -14,4 +14,6 @@
 
 4. [Solid State Physics. Essential Concepts](https://drive.google.com/file/d/1PFOEUvgG004d6059wDGFJRFgrqQTY4wk/view?usp=share_link)
 
+5. [Physics for Scientists and Engineers with Modern Physics](https://drive.google.com/file/d/1wYNHjIjV813kifV7KYMyUuLmNFd_m3G6/view?usp=share_link)
+
 
