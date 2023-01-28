@@ -16,4 +16,8 @@
 
 5. [Physics for Scientists and Engineers with Modern Physics](https://drive.google.com/file/d/1wYNHjIjV813kifV7KYMyUuLmNFd_m3G6/view?usp=share_link)
 
+6. [Introductory Linear Algebra](https://en.wikibooks.org/wiki/Introductory_Linear_Algebra)
+
+7. []()
+
 
