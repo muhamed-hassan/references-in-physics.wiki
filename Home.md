@@ -20,4 +20,6 @@
 
 7. [Linear Algebra](https://en.wikibooks.org/wiki/Linear_Algebra)
 
+8. [Discrete Mathematics](https://en.wikibooks.org/wiki/Discrete_Mathematics/Print_version)
+
 
