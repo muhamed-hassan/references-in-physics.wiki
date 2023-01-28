@@ -18,6 +18,6 @@
 
 6. [Introductory Linear Algebra](https://en.wikibooks.org/wiki/Introductory_Linear_Algebra)
 
-7. []()
+7. [Linear Algebra](https://en.wikibooks.org/wiki/Linear_Algebra)
 
 
