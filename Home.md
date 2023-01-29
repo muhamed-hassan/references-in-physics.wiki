@@ -22,4 +22,7 @@
 
 8. [Discrete Mathematics](https://en.wikibooks.org/wiki/Discrete_Mathematics/Print_version)
 
+9. [A Book of Abstract Algebra](https://github.com/muhamed-hassan/references-in-physics/files/10529360/A.Book.of.Abstract.Algebra.pdf)
+
+10. 
 
