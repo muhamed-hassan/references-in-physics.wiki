@@ -24,5 +24,8 @@
 
 9. [A Book of Abstract Algebra](https://github.com/muhamed-hassan/references-in-physics/files/10529360/A.Book.of.Abstract.Algebra.pdf)
 
-10. 
+10. [Algebra and Trigonometry](https://github.com/muhamed-hassan/references-in-physics/files/10529362/Algebra.and.Trigonometry.pdf)
+
+11.
+
 
