@@ -26,6 +26,8 @@
 
 10. [Algebra and Trigonometry](https://github.com/muhamed-hassan/references-in-physics/files/10529362/Algebra.and.Trigonometry.pdf)
 
-11.
+11. [Calculus](https://drive.google.com/file/d/1_XVkMu8W2UCbA8ckQX4y9WUNzyMWA1uK/view?usp=share_link)
+
+12. [Calculus, a complete course](https://drive.google.com/file/d/1q1kQUzHHerO0hP8u7m54AINMZEay6xHF/view?usp=share_link)
 
 
