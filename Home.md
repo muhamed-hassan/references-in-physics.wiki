@@ -1,5 +1,7 @@
 # Theories:
 
+* [Mathematics](https://en.wikipedia.org/wiki/Mathematics)
+
 * [Physics](https://en.wikipedia.org/wiki/Physics)
 
 ***
