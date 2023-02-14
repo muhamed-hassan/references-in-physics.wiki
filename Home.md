@@ -36,6 +36,6 @@
 * Mechanics
   - [Statics](https://drive.google.com/file/d/1S9-If9W7tYPR7bt2ga7koaZAZiCdIHoe/view?usp=share_link)
   - [Dynamics](https://drive.google.com/file/d/1RBFsg3tjFhJRX5YG8epgxFvnk_tCaPUe/view?usp=share_link)
-  - []()
+  - [Statics And Dynamics](https://drive.google.com/file/d/1ApLSwodXHetWRT44xib86WGGKDxYvlt4/view?usp=share_link)
 
 
