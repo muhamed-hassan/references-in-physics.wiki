@@ -33,4 +33,9 @@
 
 * [Calculus, a complete course](https://drive.google.com/file/d/1q1kQUzHHerO0hP8u7m54AINMZEay6xHF/view?usp=share_link)
 
+* Mechanics
+  - [Statics](https://drive.google.com/file/d/1S9-If9W7tYPR7bt2ga7koaZAZiCdIHoe/view?usp=share_link)
+  - []()
+  - []()
+
 
