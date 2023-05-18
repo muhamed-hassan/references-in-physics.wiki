@@ -14,4 +14,7 @@
 
 * [Modern Physics](https://drive.google.com/file/d/1wYNHjIjV813kifV7KYMyUuLmNFd_m3G6/view?usp=share_link)
 
+* [Energy and Movement](https://github.com/muhamed-hassan/references-in-physics/files/11506437/BISL.14.-.Energy.and.Movement.pdf)
+
+
 
