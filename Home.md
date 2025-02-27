@@ -26,10 +26,6 @@ You might need to check the [imperial-system](https://en.wikipedia.org/wiki/Impe
 
 ***
 
-![What-is-Physics](https://github.com/user-attachments/assets/ccbf47da-b9fd-41f7-b71a-1f6ec6e1dff2)
-
-![1681209899php8OqvF2](https://github.com/user-attachments/assets/eb14829e-d119-4f34-9271-28191645e555)
-
 ![xSoberZUiEamaySkdwSV3U](https://github.com/user-attachments/assets/1d8514b4-6d03-4cfc-9f7a-ff7fb3bf964c)
 
 ![giphy](https://github.com/muhamed-hassan/references-in-physics/assets/17825804/6eb2d9e1-cb32-4ca2-b49d-1894da8d5840)
