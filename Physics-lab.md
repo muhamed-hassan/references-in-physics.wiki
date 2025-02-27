@@ -32,4 +32,13 @@
 
 ![flashlight-595110980](https://github.com/user-attachments/assets/4db9db95-d8eb-4346-ab7f-b7940ee2ce32)
 
+![FU7D20OL42QWGSU](https://github.com/user-attachments/assets/75648508-a7f6-49e9-b717-c8196c5edcc4)
+
+![IMG_0036_b1](https://github.com/user-attachments/assets/381c7228-7e85-4df7-8603-569f41b80d47)
+
+![92f9f192-f929-41a1-9111-2d24300486e3_1](https://github.com/user-attachments/assets/7116fdf5-1b9e-41f4-880f-0c3ef1d2165c)
+
+![7100wvRs03L](https://github.com/user-attachments/assets/03ce176d-d752-4fe5-9907-a3db2d2802e1)
+
+![electriccomponents-1](https://github.com/user-attachments/assets/d0263d7b-9bce-46e6-a593-2d6c41b87348)
 
