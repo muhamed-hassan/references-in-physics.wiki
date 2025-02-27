@@ -40,5 +40,3 @@
 
 ![7100wvRs03L](https://github.com/user-attachments/assets/03ce176d-d752-4fe5-9907-a3db2d2802e1)
 
-![electriccomponents-1](https://github.com/user-attachments/assets/d0263d7b-9bce-46e6-a593-2d6c41b87348)
-
