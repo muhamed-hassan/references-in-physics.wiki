@@ -40,3 +40,6 @@
 
 ![7100wvRs03L](https://github.com/user-attachments/assets/03ce176d-d752-4fe5-9907-a3db2d2802e1)
 
+![passive-components-capacitors-capacitors](https://github.com/user-attachments/assets/ac8f1392-2b20-4639-85d2-060c0fb04ae5)
+
+![transistor-and-electronic-parts](https://github.com/user-attachments/assets/8c92d7ff-ba37-4255-842e-16468a2a7e5f)
