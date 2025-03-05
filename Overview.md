@@ -24,6 +24,4 @@
 
 ![assembling-electronics-scaled](https://github.com/user-attachments/assets/1f2a55f8-92eb-4f67-a5cd-941f9f327524)
 
-![depositphotos_36372223_l](https://github.com/user-attachments/assets/da91a9fe-d335-4e84-b147-e23e9d1e79dc)
-
 ![ed-path-it-stops-in-an-open-circuit-key-for-powering-devices-vector](https://github.com/user-attachments/assets/ab35c599-beb2-4458-bdb5-4243e108ce63)
