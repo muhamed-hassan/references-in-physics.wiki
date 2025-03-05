@@ -43,3 +43,8 @@
 ![passive-components-capacitors-capacitors](https://github.com/user-attachments/assets/ac8f1392-2b20-4639-85d2-060c0fb04ae5)
 
 ![transistor-and-electronic-parts](https://github.com/user-attachments/assets/8c92d7ff-ba37-4255-842e-16468a2a7e5f)
+
+![unnamed](https://github.com/user-attachments/assets/c7698464-291b-420a-982c-3d5eb036e694)
+
+![11950](https://github.com/user-attachments/assets/97e91508-ddf4-4678-b317-b1d9dca6fa86)
+
