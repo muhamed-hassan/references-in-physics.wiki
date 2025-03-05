@@ -47,3 +47,6 @@
 ![11950](https://github.com/user-attachments/assets/97e91508-ddf4-4678-b317-b1d9dca6fa86)
 
 ![depositphotos_36372223_l](https://github.com/user-attachments/assets/da91a9fe-d335-4e84-b147-e23e9d1e79dc)
+
+![elegoo-uno-r3-super-starter-kit-compatible-with-arduino-ide-arduino-stem-kits-elegoo-shop-427270](https://github.com/user-attachments/assets/9754e436-1296-4a6f-83c1-01798804feec)
+
