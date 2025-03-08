@@ -18,8 +18,6 @@ You might need to check the [imperial-system](https://en.wikipedia.org/wiki/Impe
 
 * [Fundamentals of Physics](https://drive.google.com/file/d/1U9NpVBPwBZ_QRS4-84SZ8w2rcH39fsU7/view?usp=sharing)
 
-* [Solid State Physics. Essential Concepts](https://drive.google.com/file/d/1PFOEUvgG004d6059wDGFJRFgrqQTY4wk/view?usp=share_link)
-
 * [Modern Physics](https://drive.google.com/file/d/1wYNHjIjV813kifV7KYMyUuLmNFd_m3G6/view?usp=share_link)
 
 * [Energy and Movement](https://github.com/muhamed-hassan/references-in-physics/files/11506437/BISL.14.-.Energy.and.Movement.pdf)
