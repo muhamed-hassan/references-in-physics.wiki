@@ -1,5 +1,7 @@
 ![GettyImages-503027501](https://github.com/user-attachments/assets/ed6f28ef-9577-450f-87d9-1be1269ab2a7)
 
+![ef73632b4885d1112bba2b8d2357ee7328594f60_41](https://github.com/user-attachments/assets/8409d544-39bc-44ae-8f54-f4b39fe53a0f)
+
 ![Hookes_Law_1500x1000_3_1445x](https://github.com/user-attachments/assets/2f5a3ff9-6cb3-401f-93db-3b159efb21f3)
 
 ![horseshoeMagnet__05252](https://github.com/user-attachments/assets/49f8002f-002d-4771-a4d1-fa7b8d1d802e)
