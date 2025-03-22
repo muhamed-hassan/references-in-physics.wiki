@@ -1,3 +1,9 @@
+![layers-of-the-earth-diagram](https://github.com/user-attachments/assets/ae5b0cf1-4e85-48d1-b27c-42c55dc5edbd)
+
+![ovGsEzUcsIUOyCTCHdFIKV3NwY0Hpm2I8xW0k-PAoE8](https://github.com/user-attachments/assets/3165c3b1-ef32-4f53-bfd5-9f6ad54bb0fd)
+
+![shutterstock-1697221522](https://github.com/user-attachments/assets/193e55fc-596c-4cd5-81a7-239b752886be)
+
 ![xSoberZUiEamaySkdwSV3U](https://github.com/user-attachments/assets/1d8514b4-6d03-4cfc-9f7a-ff7fb3bf964c)
 
 ![phys5_7f_21](https://github.com/user-attachments/assets/17183745-7769-4024-8de9-6679401b2b7d)
