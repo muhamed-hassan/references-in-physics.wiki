@@ -8,13 +8,7 @@ You might need to check the [imperial-system](https://en.wikipedia.org/wiki/Impe
 ***
 ***
 
-# Theories:
-
-[Physics](https://en.wikipedia.org/wiki/Physics)
-
-***
-
-# Suggested References:
+# Suggested references in [physics](https://en.wikipedia.org/wiki/Physics):
 
 * [Fundamentals of Physics](https://drive.google.com/file/d/1U9NpVBPwBZ_QRS4-84SZ8w2rcH39fsU7/view?usp=sharing)
 
