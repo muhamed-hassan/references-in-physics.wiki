@@ -1,5 +1,3 @@
-![GettyImages-503027501](https://github.com/user-attachments/assets/ed6f28ef-9577-450f-87d9-1be1269ab2a7)
-
 ![MU-IM147_G](https://github.com/user-attachments/assets/3d005f84-b886-4027-ba89-07c0b9f4816e)
 
 ![ef73632b4885d1112bba2b8d2357ee7328594f60_41](https://github.com/user-attachments/assets/8409d544-39bc-44ae-8f54-f4b39fe53a0f)
