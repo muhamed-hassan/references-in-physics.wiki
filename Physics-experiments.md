@@ -17,3 +17,8 @@
 ![111684_xl](https://github.com/user-attachments/assets/7a61f21b-cd3e-4f99-bf3a-718681f23fd4)
 
 ![rhhqnshceayb1](https://github.com/user-attachments/assets/1dd0b2b0-4adc-4623-88ea-ba0b18f7bf43)
+
+![s152654](https://github.com/user-attachments/assets/11e26710-7a60-4c2c-8731-27e71fb86791)
+
+![65569e7df4d21b0881388c66-energizer-e522-max-9-volt-alkaline](https://github.com/user-attachments/assets/d4b60f83-1ac2-480a-b644-5ec91a691fad)
+
