@@ -6,3 +6,5 @@
   - [Physics experiments](https://github.com/muhamed-hassan/references-in-physics/wiki/Physics-experiments)
 
 * [Jokes section](https://github.com/muhamed-hassan/references-in-physics/wiki/Science-clubs) 🤡
+
+* [Fireworks](https://github.com/muhamed-hassan/references-in-physics/wiki/Fireworks)
