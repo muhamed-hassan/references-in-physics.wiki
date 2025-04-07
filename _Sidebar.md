@@ -7,4 +7,4 @@
 
 * [Jokes section](https://github.com/muhamed-hassan/references-in-physics/wiki/Science-clubs) 🤡
 
-* [Fireworks](https://github.com/muhamed-hassan/references-in-physics/wiki/Fireworks)
+* [Fireworks 🤣 😜](https://github.com/muhamed-hassan/references-in-physics/wiki/Fireworks)
